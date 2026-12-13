@@ -51,7 +51,7 @@ Created visual charts on the cleaned dataset to inspect distributions, customer 
 
 ## 📂 Repository Structure
 ```text
-├── messy_customer_data.csv              # Raw dataset (10,200 rows)
+├── messy_customer_sales_data.csv        # Raw dataset (10,200 rows)
 ├── cleaned_customer_data.csv            # Final analysis-ready dataset (8,989 rows)
 ├── Customer_Data_Cleaning_Python.ipynb  # Complete Python notebook with cleaning & Seaborn EDA charts
 └── README.md                            # Project documentation
